@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+  <meta charset="UTF-8">
+  <title>MiniLab Computacional</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <header>
+    <h1>MiniLab Computacional</h1>
+    <p>Clique em um componente para saber como ele funciona</p>
+  </header>
+
+  <main>
+    <div class="container">
+
+      <div class="card" onclick="mostrarInfo('cpu')">CPU
+      <img src="img/CPU.png" alt="" width="200px">  
+      </div>
+      <div class="card" onclick="mostrarInfo('ram')">Memória RAM
+        <img src="img/RAM.png" alt="" width="200px">
+      </div>
+      <div class="card" onclick="mostrarInfo('armazenamento')">HD / SSD
+        <img src="img/HD.png" alt="" width="200px">
+      </div>
+      <div class="card" onclick="mostrarInfo('placa')">Placa-mãe
+        <img src="img/MAE.png" alt="" width="200px">
+      </div>
+      <div class="card" onclick="mostrarInfo('Video')">GPU
+        <img src="img/GPU.png" alt="" width="200px">
+      </div>
+    </div>
+
+    <div id="info">
+      <h2>Informação</h2>
+      <p>"Site feito sobre o assunto da avaliação III da disciplina Arquitetura de Computadores"</p>
+      <p>Gustavo Dias</p>
+    </div>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>

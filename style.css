@@ -1,0 +1,77 @@
+/* Fonte */
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #0f172a;
+  color: white;
+  text-align: center;
+}
+/* 
+padding: cria espaço interno (deixa o topo “respirar”)
+background: muda a cor do topo */
+header {
+  padding: 20px;
+  background: #1d1d1d;
+  
+}
+/* display: flex: ativa o flexbox (organização automática)
+justify-content: center: centraliza os cards na tela
+gap: 20px: espaço entre os cards
+margin: 30px: espaço externo
+flex-wrap: wrap: quebra linha se não couber (responsivo) */
+.container {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  margin: 50px;
+  flex-wrap: wrap;
+}
+/*background: cor do card
+padding: espaço interno
+border-radius: deixa borda arredondada
+cursor: pointer; mostra que é clicável
+transition: suaviza animações
+width: tamanho fixo */
+.card {
+  background: #334155;
+  padding: 30px;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+  width: 150px;
+}
+/* Quando passa o mouse:
+background: muda a cor
+transform: scale(1.05): aumenta levemente (efeito zoom) */
+.card:hover {
+  background: #475569;
+  transform: scale(1.05);
+}
+/*Área onde aparece o texto:
+background: fundo diferente
+margin: espaço externo
+padding: espaço interno
+border-radius: borda arredondada */
+#info {
+  background: #1e293b;
+  margin: 20px;
+  padding: 25px;
+  border-radius: 100px;
+}
+/*Controla as imagens:
+width/height: tamanho fixo
+object-fit: contain: não distorce a imagem
+margin-bottom: espaço entre imagem e texto */
+.card img {
+  width: 150px;
+  height: 150px;
+  object-fit: contain;
+  margin-bottom: 0px;
+}
+/* Texto do nome:
+margin: 0: remove espaço padrão
+font-weight: bold: deixa em negrito */
+.card p {
+  margin: 0;
+  font-weight: bold;
+}
