@@ -1,3 +1,44 @@
+window.onload = function () {
+  const texto = document.getElementById("boot-text");
+  const progress = document.querySelector(".progress");
+  const bootScreen = document.getElementById("boot-screen");
+
+  let mensagens = [
+    "Inicializando sistema...",
+    "Carregando BIOS...",
+    "Detectando hardware...",
+    "Inicializando memória RAM...",
+    "Carregando sistema operacional...",
+    "Finalizando..."
+  ];
+
+  let i = 0;
+  let progresso = 0;
+
+  function atualizarBoot() {
+    if (i < mensagens.length) {
+      texto.innerHTML += mensagens[i] + "<br>";
+      i++;
+      progresso += 15;
+      progress.style.width = progresso + "%";
+
+      setTimeout(atualizarBoot, 800);
+    } else {
+      setTimeout(() => {
+        bootScreen.style.opacity = "0";
+        bootScreen.style.transition = "0.5s";
+
+        setTimeout(() => {
+          bootScreen.style.display = "none";
+        }, 500);
+      }, 800);
+    }
+  }
+
+  atualizarBoot();
+};
+
+
 function mostrarInfo(componente) {
   const info = document.getElementById("info");
 
